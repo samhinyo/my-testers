@@ -293,6 +293,13 @@ jobs:
           GH_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}
         run: bash scripts/bug_report.sh
 
+      - name: Test case to run (brief briefs/test_case.md)
+        if: inputs.brief == 'briefs/test_case.md'
+        env: { TEST_CASE: "${{ secrets.TEST_CASE }}" }   # a secret: the steps hold test data and this log is public
+        run: |
+          [ -n "$TEST_CASE" ] || { echo "::error::the TEST_CASE secret is empty"; exit 1; }
+          printf '%s\n' "$TEST_CASE" > briefs/test_case_steps.md
+
       # Optional: Explore-Compile-Replay compiles the path of the agent to a Maestro flow,
       # replayed once the agent is done (scripts/ecr_replay.py), or replays the traces kept
       # in a folder several times (replay_traces, scripts/replay_set.py). Both are pinned.
