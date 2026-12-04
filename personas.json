@@ -90,6 +90,51 @@
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
   },
   {
+    "id": "agent-01",
+    "platform": "android",
+    "profile": "Car owner, 35, reads Thai, new customer, follows each registration step carefully.",
+    "goal": "Full registration flow: choose Thai, register, and go through every step (terms, identity, OTP, PIN, consent) as far as possible. Never invent a national ID, passport or phone number: if a step needs one you were not given, report where you stopped.",
+    "locale": "th-TH",
+    "geo": [13.7563, 100.5018],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "agent-02",
+    "platform": "android",
+    "profile": "Retired civil servant, 70, reads Thai, low vision, uses Android's largest font size (200%).",
+    "goal": "Accessibility: read every screen you can reach and check that text is not cut off, buttons stay reachable, contrast is sufficient, and controls have names and large enough touch targets.",
+    "locale": "th-TH",
+    "geo": [13.7563, 100.5018],
+    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light"}
+  },
+  {
+    "id": "agent-03",
+    "platform": "android",
+    "profile": "Student, 22, reads Thai, uses a small phone with one hand.",
+    "goal": "Small screen: open every main screen and form you can reach and check for cut text, overlapping elements, and buttons hidden by the keyboard or below the screen.",
+    "locale": "th-TH",
+    "geo": [13.7563, 100.5018],
+    "device": {"name": "Pixel 4a, Android 13", "profile": "pixel_4a", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "agent-04",
+    "platform": "android",
+    "profile": "Office worker, 30, reads Thai, keeps the phone up to date, switches between apps often.",
+    "goal": "Compatibility with Android 15: check launch, permissions, back navigation, leaving the app and coming back, web pages inside the app, and content hidden behind the status or navigation bar.",
+    "locale": "th-TH",
+    "geo": [13.7563, 100.5018],
+    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "agent-05",
+    "platform": "android",
+    "profile": "Business owner, 45, reads Thai, uses a very large phone.",
+    "goal": "Large screen: open every main screen you can reach and check for stretched images, wasted space, misaligned elements, and content hidden behind the status or navigation bar.",
+    "locale": "th-TH",
+    "geo": [13.7563, 100.5018],
+    "device": {"name": "Pixel 9 Pro XL, Android 16", "profile": "pixel_9_pro_xl", "android_api": 36, "font_scale": 1.0, "theme": "light"}
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
